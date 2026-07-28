@@ -1,0 +1,1 @@
+print("Hello, WSL and VS Code!")
